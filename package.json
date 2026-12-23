@@ -1,6 +1,7 @@
 {
   "name": "notestash-vite",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "version": "10.0.0",
   "type": "module",
   "scripts": {

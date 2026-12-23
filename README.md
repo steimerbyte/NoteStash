@@ -130,7 +130,11 @@ Tagged `v10.x.y` — see [releases page](https://github.com/yourusername/notesta
 
 ## License
 
-ISC
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
+
+Bundled third-party component: `jszip.min.js` © 2009–2016 Stuart Knightley, dual-licensed MIT/GPLv3 (see the file header); it is not covered by the MITNC license.
 
 ## Author
 
